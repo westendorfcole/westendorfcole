@@ -1,28 +1,29 @@
-## Hi there 👋
+## Hi, I'm Cole 👋
 
-I’m **Cole Westendorf**, a Statistics and Computer Science co-op student at the University of Victoria, passionate about designing **data-driven solutions** and **innovative software**. Cuttently interested in artificial intellegence and data analysis.
+Computer Science & Statistics graduate from the **University of Victoria** (June 2026), based in Victoria, BC.
+I build data and machine learning tools, and enjoy explaining them to the people who use them.
 
-- 🔭 **I’m currently working on**:
-  - An **LSTM-based deep learning model** to improve building HVAC and lighting efficiency by at least 15%
-  - **Satellite TTC Transceiver firmware** in C/Python to enable real-time data transmission
-  - A **Baseball Pitch Predictor** using Neural Networks and K-Means Clustering over 2,000,000+ data points
-  
-- 🌱 **I’m currently learning**: 
-  - Advanced AI frameworks like **TensorFlow** and **PyTorch**
-  - Deeper front-end development with **React** and **Node.js**
-  - Techniques for large-scale data processing and predictive analytics
-  
-- 💬 **Ask me about**:
-  - **Machine Learning**, **Data Analysis**, and **Predictive Modeling**
-  - Collaborating on cross-functional engineering projects
-  - Transitioning **data insights** from research to real-world applications
-  
-- 📫 **How to reach me**:
-  - Email: [ckwestendorf@gmail.com](mailto:ckwestendorf@gmail.com)
-  - LinkedIn: [linkedin.com/in/cole-westendorf-b773ba2a8/](https://www.linkedin.com/in/cole-westendorf-b773ba2a8/)
-  - GitHub: [github.com/westendorfcole](https://github.com/westendorfcole)
-  
-- ⚡ **Fun fact**:
-  - I’m a **former Varsity/NCAA Division I swimmer**—balancing rigorous training with full-time academics, this experience taught me the discipline, hard work, and collaboration skills I bring to every project!
+I'm looking for **solutions engineering, data analyst and junior developer** roles in Victoria, Vancouver or remote.
 
-Thanks for stopping by! Feel free to explore my repositories and reach out if you’re interested in **machine learning**, **software engineering**, or just want to talk **tech**. 
+### Projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**Connect**](https://github.com/lelandsion/connect) | AI web app that forecasts building energy use with an LSTM model and serves recommendations to a React dashboard. Built with [Leland Sion](https://github.com/lelandsion); showcased in the CUCAI 2025 project competition. | Python, TensorFlow, React, MongoDB | 
+| [**Satellite Radio Firmware**](https://github.com/UVicSatelliteDesign/COMP_SLIP_TTC) | Configured the CC1201 sub-GHz radio for a CubeSat payload and set up its STM32 firmware project, then worked on the SPI driver for register access, command strobes and FIFOs. UVic Satellite and Design. | C, STM32, SPI | 
+| **Network Protocol Analyzers** | An HTTP/1.1 client on raw TCP/TLS sockets, plus packet-captured parsers that rebuild TCP connections and traceroute paths. Pure Python, no third-party libraries. | Python, sockets, TCP/IP |
+| **Time Series Forecasting** | ARIMA forecasts of BC vehicle impoundment data with 95% confidence intervals and residual diagnostics. | R |
+
+### Tools I Use
+
+**Languages:** Python · SQL · R · JavaScript · Java · C/C++
+**ML & data:** scikit-learn · PyTorch · TensorFlow · pandas · NumPy · Power BI
+**Tools:**  Git · Docker · React · Linux · Google Cloud
+
+### Off the Keyboard 
+
+Former NCAA Division I swimmer and U Sports national finalist with the UVic Vikes.
+
+### Get in Touch 
+
+[LinkedIn](https://www.linkedin.com/in/cole-westendorf) · ckwestendorf@gmail.com
